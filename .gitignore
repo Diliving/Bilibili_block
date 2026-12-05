@@ -1,0 +1,27 @@
+# Build output
+*.pdb
+*.obj
+*.o
+*.log
+bin/
+obj/
+build/temp/
+build/webview2/
+
+# Local runtime data / user profiles
+profile/
+profiles/
+User Data/
+*.user-data/
+
+# IDE / OS
+.vs/
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Local test artifacts
+__*
+*.screenshot.*
